@@ -30,7 +30,7 @@ def job3():
 
 
 class CustomScheduler(object):
-    """Decent, smart job scheduler for evtools.
+    """
     Usage:
 
     With default scheduler:
